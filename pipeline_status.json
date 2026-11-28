@@ -82,21 +82,22 @@
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "running",
-      "timestamp": "2026-11-28T22:29:06.676902",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:33:11.571933",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-11-28T22:29:06.676885"
     },
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.073662",
+      "status": "running",
+      "timestamp": "2026-11-28T22:33:11.574580",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-28T22:33:11.574567"
     },
     {
       "account": "Circle Taxi",
