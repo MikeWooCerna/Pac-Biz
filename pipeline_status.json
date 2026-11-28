@@ -147,66 +147,72 @@
     {
       "account": "Parentis Health",
       "script": "parentis_pull.py",
-      "status": "running",
-      "timestamp": "2026-11-28T22:23:47.450492",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:23:52.347420",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-11-28T22:23:47.450481"
     },
     {
       "account": "Britelift",
       "script": "britelift_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.189528",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:23:57.687837",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-28T22:23:52.353043"
     },
     {
       "account": "Britelift Chat",
       "script": "britelift_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.202700",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:24:02.760134",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-28T22:23:57.701164"
     },
     {
       "account": "RideX",
       "script": "Ridex_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.216484",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:24:07.380463",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-28T22:24:02.774656"
     },
     {
       "account": "C&H",
       "script": "ch_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.230275",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:24:13.008508",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-28T22:24:07.394920"
     },
     {
       "account": "Blueline",
       "script": "bl_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.241893",
+      "status": "checking",
+      "timestamp": "2026-11-28T22:24:18.330555",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-28T22:24:13.025491"
     },
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-28T22:22:44.254837",
+      "status": "running",
+      "timestamp": "2026-11-28T22:24:18.346004",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-28T22:24:18.345990"
     },
     {
       "account": "Kelowna",
