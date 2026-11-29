@@ -34,21 +34,22 @@
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "running",
-      "timestamp": "2026-11-29T20:07:59.299928",
+      "status": "checking",
+      "timestamp": "2026-11-29T20:14:33.585255",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-11-29T20:07:59.299901"
     },
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-29T20:07:39.929212",
+      "status": "running",
+      "timestamp": "2026-11-29T20:14:33.600747",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-29T20:14:33.600732"
     },
     {
       "account": "Vermont",
@@ -231,4 +232,8 @@
       "status": "queued",
       "timestamp": "2026-11-29T20:07:40.158181",
       "lane": "Lane 4 - Standard and Direct",
-      "exi
+      "exit_code": null,
+      "error": null
+    }
+  ]
+}
