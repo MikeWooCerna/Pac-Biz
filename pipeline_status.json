@@ -24,20 +24,22 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:53.893630",
+      "status": "running",
+      "timestamp": "2026-11-30T21:15:58.849429",
       "lane": "Lane 1 - Skyline",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-30T21:15:58.849417"
     },
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:53.896568",
+      "status": "running",
+      "timestamp": "2026-11-30T21:16:13.849399",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-30T21:16:13.849384"
     },
     {
       "account": "VIP",
@@ -69,11 +71,12 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:53.948194",
+      "status": "running",
+      "timestamp": "2026-11-30T21:16:28.849345",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-30T21:16:28.849328"
     },
     {
       "account": "Associated Cab",
@@ -114,38 +117,42 @@
     {
       "account": "M7",
       "script": "m7_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:54.007419",
+      "status": "checking",
+      "timestamp": "2026-11-30T21:16:49.195982",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-30T21:16:43.848883"
     },
     {
       "account": "DMG",
       "script": "dmg_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:54.019146",
+      "status": "checking",
+      "timestamp": "2026-11-30T21:16:54.881577",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-30T21:16:49.214478"
     },
     {
       "account": "R4H",
       "script": "r4h_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:54.030571",
+      "status": "checking",
+      "timestamp": "2026-11-30T21:16:59.862923",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-11-30T21:16:54.897381"
     },
     {
       "account": "Parentis Health",
       "script": "parentis_pull.py",
-      "status": "queued",
-      "timestamp": "2026-11-30T21:15:54.042399",
+      "status": "running",
+      "timestamp": "2026-11-30T21:16:59.877965",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-11-30T21:16:59.877947"
     },
     {
       "account": "Britelift",
