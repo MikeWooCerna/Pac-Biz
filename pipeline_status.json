@@ -233,32 +233,35 @@
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-02T19:06:57.039289",
+      "status": "pass",
+      "timestamp": "2026-12-02T19:15:23.091656",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-02T19:00:14.583544"
+      "started_at": "2026-12-02T19:00:14.583544",
+      "rows": 3835
     },
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-02T19:09:52.650791",
+      "status": "pass",
+      "timestamp": "2026-12-02T19:15:23.245827",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-02T19:06:57.042302"
+      "started_at": "2026-12-02T19:06:57.042302",
+      "rows": 3153
     },
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-02T19:13:04.209026",
+      "status": "pass",
+      "timestamp": "2026-12-02T19:15:23.386276",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-02T19:09:52.654974"
+      "started_at": "2026-12-02T19:09:52.654974",
+      "rows": 3521
     }
   ]
 }
