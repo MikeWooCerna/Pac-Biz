@@ -24,31 +24,32 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-02T18:58:50.034466",
+      "status": "checking",
+      "timestamp": "2026-12-02T19:07:15.846492",
       "lane": "Lane 1 - Skyline",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-02T18:58:50.034449"
     },
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-02T18:59:05.035078",
+      "status": "checking",
+      "timestamp": "2026-12-02T19:07:45.473416",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-02T18:59:05.035062"
     },
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-02T18:58:45.871510",
+      "status": "running",
+      "timestamp": "2026-12-02T19:07:45.485256",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-02T19:07:45.485242"
     },
     {
       "account": "Vermont",
@@ -71,21 +72,22 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-02T18:59:20.035252",
+      "status": "checking",
+      "timestamp": "2026-12-02T19:07:24.779137",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-02T18:59:20.035239"
     },
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-02T18:58:45.916090",
+      "status": "running",
+      "timestamp": "2026-12-02T19:07:24.793570",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-02T19:07:24.793556"
     },
     {
       "account": "Ollies",
