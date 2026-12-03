@@ -219,21 +219,22 @@
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-03T19:17:05.671444",
+      "status": "checking",
+      "timestamp": "2026-12-03T19:21:47.689032",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-03T19:17:05.671428"
     },
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-03T19:10:08.016337",
+      "status": "running",
+      "timestamp": "2026-12-03T19:21:47.692429",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-03T19:21:47.692415"
     }
   ]
 }
