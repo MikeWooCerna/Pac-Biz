@@ -2,15 +2,6 @@
   {
     "run_id": "2026-08-31T19:10:53",
     "date": "Aug 31, 2026 07:10 PM",
-    "account": "britelift_pull.py",
-    "script": "britelift_pull.py",
-    "status": "healed",
-    "action": "retry",
-    "error": "Failed on attempt 1, recovered automatically on retry."
-  },
-  {
-    "run_id": "2026-08-31T19:10:53",
-    "date": "Aug 31, 2026 07:10 PM",
     "account": "Hamilton",
     "script": "Hamilton_pull.py",
     "status": "healed",
@@ -2516,6 +2507,15 @@
   {
     "run_id": "2026-12-03T19:09:13",
     "date": "Dec 03, 2026 07:09 PM",
+    "account": "Skyline",
+    "script": "Skyline_pull.py",
+    "status": "healed",
+    "action": "guarded-preserve",
+    "error": "Transient source failure protected the RAW file. Preserved local RAW has 20,837 rows vs baseline 20,837; pipeline continued using the last healthy file."
+  },
+  {
+    "run_id": "2026-12-03T20:01:35",
+    "date": "Dec 03, 2026 08:01 PM",
     "account": "Skyline",
     "script": "Skyline_pull.py",
     "status": "healed",
