@@ -104,21 +104,22 @@
     {
       "account": "Circle Taxi",
       "script": "ct_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-05T21:14:25.843213",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:16:14.785856",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-05T21:14:25.843197"
     },
     {
       "account": "YCOV",
       "script": "ycov_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.755596",
+      "status": "running",
+      "timestamp": "2026-12-05T21:16:14.789259",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-05T21:16:14.789248"
     },
     {
       "account": "M7",
