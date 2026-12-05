@@ -157,57 +157,62 @@
     {
       "account": "Britelift",
       "script": "britelift_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-05T21:00:46.824173",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:00:50.805244",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-05T21:00:46.824158"
     },
     {
       "account": "Britelift Chat",
       "script": "britelift_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.821829",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:00:54.926728",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-05T21:00:50.809410"
     },
     {
       "account": "RideX",
       "script": "Ridex_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.832852",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:00:58.738378",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-05T21:00:54.942268"
     },
     {
       "account": "C&H",
       "script": "ch_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.843415",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:01:03.357509",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-05T21:00:58.752009"
     },
     {
       "account": "Blueline",
       "script": "bl_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.856255",
+      "status": "checking",
+      "timestamp": "2026-12-05T21:01:08.058453",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-05T21:01:03.371498"
     },
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-05T20:59:40.867990",
+      "status": "running",
+      "timestamp": "2026-12-05T21:01:08.072873",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-05T21:01:08.072861"
     },
     {
       "account": "Kelowna",
