@@ -2,15 +2,6 @@
   {
     "run_id": "2026-08-31T19:10:53",
     "date": "Aug 31, 2026 07:10 PM",
-    "account": "Hamilton",
-    "script": "Hamilton_pull.py",
-    "status": "healed",
-    "action": "guarded-preserve",
-    "error": "Source safety-floor failure protected the RAW file. Preserved local RAW has 4,776 rows vs baseline 4,776; pipeline continued using the last healthy file."
-  },
-  {
-    "run_id": "2026-08-31T19:10:53",
-    "date": "Aug 31, 2026 07:10 PM",
     "account": "Trans Iowa",
     "script": "ti_pull.py",
     "status": "healed",
@@ -2516,6 +2507,15 @@
   {
     "run_id": "2026-12-03T20:01:35",
     "date": "Dec 03, 2026 08:01 PM",
+    "account": "Skyline",
+    "script": "Skyline_pull.py",
+    "status": "healed",
+    "action": "guarded-preserve",
+    "error": "Transient source failure protected the RAW file. Preserved local RAW has 20,837 rows vs baseline 20,837; pipeline continued using the last healthy file."
+  },
+  {
+    "run_id": "2026-12-06T19:01:35",
+    "date": "Dec 06, 2026 07:01 PM",
     "account": "Skyline",
     "script": "Skyline_pull.py",
     "status": "healed",
