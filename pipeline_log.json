@@ -2,15 +2,6 @@
   {
     "run_id": "2026-08-31T19:10:53",
     "date": "Aug 31, 2026 07:10 PM",
-    "account": "ac_pull.py",
-    "script": "ac_pull.py",
-    "status": "healed",
-    "action": "retry",
-    "error": "Failed on attempt 1, recovered automatically on retry."
-  },
-  {
-    "run_id": "2026-08-31T19:10:53",
-    "date": "Aug 31, 2026 07:10 PM",
     "account": "Ollies",
     "script": "ol_pull.py",
     "status": "healed",
@@ -2516,6 +2507,15 @@
   {
     "run_id": "2026-12-08T20:07:20",
     "date": "Dec 08, 2026 08:07 PM",
+    "account": "Skyline",
+    "script": "Skyline_pull.py",
+    "status": "healed",
+    "action": "guarded-preserve",
+    "error": "Transient source failure protected the RAW file. Preserved local RAW has 20,837 rows vs baseline 20,837; pipeline continued using the last healthy file."
+  },
+  {
+    "run_id": "2026-12-09T19:40:48",
+    "date": "Dec 09, 2026 07:40 PM",
     "account": "Skyline",
     "script": "Skyline_pull.py",
     "status": "healed",
