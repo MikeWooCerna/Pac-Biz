@@ -207,21 +207,22 @@
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-09T19:42:51.921965",
+      "status": "checking",
+      "timestamp": "2026-12-09T19:47:57.420720",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-09T19:42:51.921948"
     },
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-09T19:41:26.237862",
+      "status": "running",
+      "timestamp": "2026-12-09T19:47:57.424021",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-09T19:47:57.424006"
     },
     {
       "account": "YCDC",
