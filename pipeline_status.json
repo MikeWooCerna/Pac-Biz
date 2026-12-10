@@ -44,21 +44,22 @@
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-10T19:27:36.733323",
+      "status": "checking",
+      "timestamp": "2026-12-10T19:34:04.654977",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-10T19:27:36.733312"
     },
     {
       "account": "Vermont",
       "script": "vt_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-10T19:19:51.877219",
+      "status": "running",
+      "timestamp": "2026-12-10T19:34:04.659599",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-10T19:34:04.659583"
     },
     {
       "account": "Trans Iowa",
