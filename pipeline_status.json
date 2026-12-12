@@ -54,21 +54,22 @@
     {
       "account": "Vermont",
       "script": "vt_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-12T21:37:36.134228",
+      "status": "checking",
+      "timestamp": "2026-12-12T21:38:53.381576",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-12T21:37:36.134212"
     },
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-12T21:24:18.103683",
+      "status": "running",
+      "timestamp": "2026-12-12T21:38:53.384856",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-12T21:38:53.384841"
     },
     {
       "account": "Data Carz",
