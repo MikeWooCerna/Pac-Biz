@@ -82,21 +82,22 @@
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-14T19:53:35.762573",
+      "status": "checking",
+      "timestamp": "2026-12-14T19:57:47.252555",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-14T19:53:35.762563"
     },
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-14T19:46:26.892782",
+      "status": "running",
+      "timestamp": "2026-12-14T19:57:47.266091",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-14T19:57:47.266078"
     },
     {
       "account": "Circle Taxi",
@@ -219,21 +220,22 @@
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-14T19:53:09.017617",
+      "status": "checking",
+      "timestamp": "2026-12-14T19:57:23.244999",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-14T19:53:09.017603"
     },
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-14T19:46:27.028952",
+      "status": "running",
+      "timestamp": "2026-12-14T19:57:23.249228",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-14T19:57:23.249217"
     }
   ]
 }
