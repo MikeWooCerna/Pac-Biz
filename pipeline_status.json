@@ -54,21 +54,22 @@
     {
       "account": "Vermont",
       "script": "vt_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-18T23:03:15.522353",
+      "status": "checking",
+      "timestamp": "2026-12-18T23:04:38.738189",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-18T23:03:15.522339"
     },
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-18T22:48:38.756553",
+      "status": "checking",
+      "timestamp": "2026-12-18T23:05:08.447488",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-18T23:04:38.739974"
     },
     {
       "account": "Data Carz",
@@ -93,21 +94,22 @@
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-18T23:00:53.569779",
+      "status": "checking",
+      "timestamp": "2026-12-18T23:05:14.936700",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-18T23:00:53.569767"
     },
     {
       "account": "Circle Taxi",
       "script": "ct_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-18T22:48:38.796634",
+      "status": "running",
+      "timestamp": "2026-12-18T23:05:14.951683",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-18T23:05:14.951669"
     },
     {
       "account": "YCOV",
@@ -231,10 +233,10 @@
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-18T22:59:59.297485",
+      "status": "checking",
+      "timestamp": "2026-12-18T23:04:53.535014",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-18T22:59:59.297475"
     }
