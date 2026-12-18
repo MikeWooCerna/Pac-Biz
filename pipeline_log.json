@@ -2,14 +2,6 @@
   {
     "run_id": "2026-09-02T19:59:48",
     "date": "Sep 02, 2026 07:59 PM",
-    "account": "Associated Cab",
-    "script": "ac_pull.py",
-    "status": "fail",
-    "error": "    r = self.request(\"get\", url, params=params)\n  File \"C:\\Users\\Mike Woo Cerna\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\gspread\\http_client.py\", line 128, in request\n    raise APIError(response)\ngspread.exceptions.APIError: APIError: [503]: The service is currently unavailable."
-  },
-  {
-    "run_id": "2026-09-02T19:59:48",
-    "date": "Sep 02, 2026 07:59 PM",
     "account": "Ollies",
     "script": "ol_pull.py",
     "status": "not_reached",
@@ -2516,6 +2508,15 @@
   {
     "run_id": "2026-12-15T19:57:03",
     "date": "Dec 15, 2026 07:57 PM",
+    "account": "Skyline",
+    "script": "Skyline_pull.py",
+    "status": "healed",
+    "action": "guarded-preserve",
+    "error": "Transient source failure protected the RAW file. Preserved local RAW has 20,837 rows vs baseline 20,837; pipeline continued using the last healthy file."
+  },
+  {
+    "run_id": "2026-12-18T22:47:56",
+    "date": "Dec 18, 2026 10:47 PM",
     "account": "Skyline",
     "script": "Skyline_pull.py",
     "status": "healed",
