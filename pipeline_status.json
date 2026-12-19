@@ -71,21 +71,22 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-19T19:47:42.940444",
+      "status": "checking",
+      "timestamp": "2026-12-19T19:54:38.012000",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-19T19:47:42.940411"
     },
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.197076",
+      "status": "running",
+      "timestamp": "2026-12-19T19:54:38.018362",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:54:38.018346"
     },
     {
       "account": "Ollies",
