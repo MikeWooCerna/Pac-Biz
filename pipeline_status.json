@@ -34,21 +34,22 @@
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-19T19:47:27.939118",
+      "status": "checking",
+      "timestamp": "2026-12-19T19:55:03.431871",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-19T19:47:27.939095"
     },
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.097962",
+      "status": "running",
+      "timestamp": "2026-12-19T19:55:03.437630",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:55:03.437576"
     },
     {
       "account": "Vermont",
@@ -208,21 +209,22 @@
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-19T19:49:30.112996",
+      "status": "checking",
+      "timestamp": "2026-12-19T19:55:11.711626",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-19T19:49:30.112972"
     },
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.452487",
+      "status": "running",
+      "timestamp": "2026-12-19T19:55:11.750127",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:55:11.750103"
     },
     {
       "account": "YCDC",
