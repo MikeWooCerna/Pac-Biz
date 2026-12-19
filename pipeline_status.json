@@ -197,21 +197,22 @@
     {
       "account": "Blueline",
       "script": "bl_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-19T19:49:17.600538",
+      "status": "checking",
+      "timestamp": "2026-12-19T19:49:30.105075",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-19T19:49:17.600506"
     },
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.429713",
+      "status": "running",
+      "timestamp": "2026-12-19T19:49:30.112996",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:49:30.112972"
     },
     {
       "account": "Kelowna",
