@@ -24,20 +24,22 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.063813",
+      "status": "running",
+      "timestamp": "2026-12-19T19:47:12.938421",
       "lane": "Lane 1 - Skyline",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:47:12.938396"
     },
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.070984",
+      "status": "running",
+      "timestamp": "2026-12-19T19:47:27.939118",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:47:27.939095"
     },
     {
       "account": "VIP",
@@ -69,11 +71,12 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.176269",
+      "status": "running",
+      "timestamp": "2026-12-19T19:47:42.940444",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:47:42.940411"
     },
     {
       "account": "Associated Cab",
@@ -114,20 +117,22 @@
     {
       "account": "M7",
       "script": "m7_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.277992",
+      "status": "checking",
+      "timestamp": "2026-12-19T19:48:07.333266",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
-      "error": null
+      "exit_code": 0,
+      "error": null,
+      "started_at": "2026-12-19T19:47:57.943038"
     },
     {
       "account": "DMG",
       "script": "dmg_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-19T19:47:04.294628",
+      "status": "running",
+      "timestamp": "2026-12-19T19:48:07.363174",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-19T19:48:07.363148"
     },
     {
       "account": "R4H",
