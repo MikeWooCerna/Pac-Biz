@@ -24,10 +24,10 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-20T21:46:20.487862",
+      "status": "checking",
+      "timestamp": "2026-12-20T21:56:46.843964",
       "lane": "Lane 1 - Skyline",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-20T21:46:20.487848"
     },
@@ -219,21 +219,22 @@
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-20T21:52:52.015874",
+      "status": "checking",
+      "timestamp": "2026-12-20T21:56:50.580216",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-20T21:52:52.015861"
     },
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-20T21:46:17.165902",
+      "status": "running",
+      "timestamp": "2026-12-20T21:56:50.582665",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-20T21:56:50.582654"
     }
   ]
 }
