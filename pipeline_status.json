@@ -24,10 +24,10 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:44:21.102660",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:59:19.917000",
       "lane": "Lane 1 - Skyline",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:44:21.102647"
     },
@@ -64,10 +64,10 @@
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:59:13.256465",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:59:47.681318",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:59:13.256451"
     },
@@ -94,21 +94,22 @@
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:56:13.240105",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:59:52.578784",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:56:13.240092"
     },
     {
       "account": "Circle Taxi",
       "script": "ct_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-21T20:44:16.371828",
+      "status": "running",
+      "timestamp": "2026-12-21T20:59:52.591311",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-21T20:59:52.591302"
     },
     {
       "account": "YCOV",
@@ -232,10 +233,10 @@
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:55:32.298729",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:59:41.818110",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:55:32.298718"
     }
