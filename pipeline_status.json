@@ -34,21 +34,22 @@
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:44:36.102517",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:51:49.177491",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:44:36.102502"
     },
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-21T20:44:16.309631",
+      "status": "running",
+      "timestamp": "2026-12-21T20:51:49.187549",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-21T20:51:49.187538"
     },
     {
       "account": "Vermont",
@@ -71,21 +72,22 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-21T20:44:51.102683",
+      "status": "checking",
+      "timestamp": "2026-12-21T20:51:38.691358",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-21T20:44:51.102669"
     },
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-21T20:44:16.351288",
+      "status": "running",
+      "timestamp": "2026-12-21T20:51:38.694563",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-21T20:51:38.694553"
     },
     {
       "account": "Ollies",
