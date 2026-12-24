@@ -24,10 +24,10 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-24T22:27:25.458514",
+      "status": "checking",
+      "timestamp": "2026-12-24T22:42:07.209861",
       "lane": "Lane 1 - Skyline",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-24T22:27:25.458503"
     },
@@ -54,21 +54,22 @@
     {
       "account": "Vermont",
       "script": "vt_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-24T22:40:49.500919",
+      "status": "checking",
+      "timestamp": "2026-12-24T22:42:12.909565",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-24T22:40:49.500907"
     },
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-24T22:27:21.049495",
+      "status": "running",
+      "timestamp": "2026-12-24T22:42:12.912532",
       "lane": "Lane 2 - Hamilton",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-24T22:42:12.912519"
     },
     {
       "account": "Data Carz",
