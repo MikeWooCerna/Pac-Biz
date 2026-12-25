@@ -24,222 +24,244 @@
     {
       "account": "Skyline",
       "script": "Skyline_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:51:41.169638",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.361519",
       "lane": "Lane 1 - Skyline",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:36:21.204918"
+      "started_at": "2026-12-25T23:36:21.204918",
+      "rows": 20837
     },
     {
       "account": "Hamilton",
       "script": "Hamilton_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:44:29.001189",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.485308",
       "lane": "Lane 2 - Hamilton",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:36:36.204968"
+      "started_at": "2026-12-25T23:36:36.204968",
+      "rows": 4776
     },
     {
       "account": "VIP",
       "script": "vip_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:50:42.302147",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.614953",
       "lane": "Lane 2 - Hamilton",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:44:29.012658"
+      "started_at": "2026-12-25T23:44:29.012658",
+      "rows": 4620
     },
     {
       "account": "Vermont",
       "script": "vt_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:51:56.184128",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.650494",
       "lane": "Lane 2 - Hamilton",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:50:42.304535"
+      "started_at": "2026-12-25T23:50:42.304535",
+      "rows": 713
     },
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:52:21.706755",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.670501",
       "lane": "Lane 2 - Hamilton",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:51:56.186715"
+      "started_at": "2026-12-25T23:51:56.186715",
+      "rows": 119
     },
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:43:50.588010",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.793733",
       "lane": "Lane 3 - Direct QA",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:36:51.204534"
+      "started_at": "2026-12-25T23:36:51.204534",
+      "rows": 3704
     },
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:48:31.990516",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.893058",
       "lane": "Lane 3 - Direct QA",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:43:50.590224"
+      "started_at": "2026-12-25T23:43:50.590224",
+      "rows": 3527
     },
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:52:24.987087",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:32.997700",
       "lane": "Lane 3 - Direct QA",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:48:31.993152"
+      "started_at": "2026-12-25T23:48:31.993152",
+      "rows": 2646
     },
     {
       "account": "Circle Taxi",
       "script": "ct_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:54:14.361199",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.059665",
       "lane": "Lane 3 - Direct QA",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:52:24.997367"
+      "started_at": "2026-12-25T23:52:24.997367",
+      "rows": 2006
     },
     {
       "account": "YCOV",
       "script": "ycov_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-25T23:54:14.363630",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.115021",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:54:14.363621"
+      "started_at": "2026-12-25T23:54:14.363621",
+      "rows": 1238
     },
     {
       "account": "M7",
       "script": "m7_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:10.042873",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.136479",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:06.204471"
+      "started_at": "2026-12-25T23:37:06.204471",
+      "rows": 129
     },
     {
       "account": "DMG",
       "script": "dmg_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:14.551981",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.170711",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:10.055080"
+      "started_at": "2026-12-25T23:37:10.055080",
+      "rows": 1032
     },
     {
       "account": "R4H",
       "script": "r4h_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:18.458429",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.192009",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:14.562387"
+      "started_at": "2026-12-25T23:37:14.562387",
+      "rows": 188
     },
     {
       "account": "Parentis Health",
       "script": "parentis_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:21.903222",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.207859",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:18.468514"
+      "started_at": "2026-12-25T23:37:18.468514",
+      "rows": 69
     },
     {
       "account": "Britelift",
       "script": "britelift_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:25.667106",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.229485",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:21.913080"
+      "started_at": "2026-12-25T23:37:21.913080",
+      "rows": 139
     },
     {
       "account": "Britelift Chat",
       "script": "britelift_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:29.693102",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.254070",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:25.670605"
+      "started_at": "2026-12-25T23:37:25.670605",
+      "rows": 310
     },
     {
       "account": "RideX",
       "script": "Ridex_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:35.609375",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.273582",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:29.704193"
+      "started_at": "2026-12-25T23:37:29.704193",
+      "rows": 118
     },
     {
       "account": "C&H",
       "script": "ch_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:40.862376",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.300773",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:35.620828"
+      "started_at": "2026-12-25T23:37:35.620828",
+      "rows": 488
     },
     {
       "account": "Blueline",
       "script": "bl_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:37:45.092061",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.327456",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:40.874227"
+      "started_at": "2026-12-25T23:37:40.874227",
+      "rows": 460
     },
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:43:33.303337",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.434541",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:37:45.106517"
+      "started_at": "2026-12-25T23:37:45.106517",
+      "rows": 3835
     },
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:47:53.754289",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.527879",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:43:33.305518"
+      "started_at": "2026-12-25T23:43:33.305518",
+      "rows": 3153
     },
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "checking",
-      "timestamp": "2026-12-25T23:52:13.146740",
+      "status": "pass",
+      "timestamp": "2026-12-25T23:55:33.642894",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": 0,
       "error": null,
-      "started_at": "2026-12-25T23:47:53.756680"
+      "started_at": "2026-12-25T23:47:53.756680",
+      "rows": 3521
     }
   ]
 }
