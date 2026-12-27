@@ -2,14 +2,6 @@
   {
     "run_id": "2026-09-02T19:59:48",
     "date": "Sep 02, 2026 07:59 PM",
-    "account": "YCDC",
-    "script": "ycdc_pull.py",
-    "status": "not_reached",
-    "error": null
-  },
-  {
-    "run_id": "2026-09-02T19:59:48",
-    "date": "Sep 02, 2026 07:59 PM",
     "account": "Blueline",
     "script": "bl_pull.py",
     "status": "not_reached",
@@ -2522,6 +2514,15 @@
   {
     "run_id": "2026-12-26T19:43:59",
     "date": "Dec 26, 2026 07:43 PM",
+    "account": "Skyline",
+    "script": "Skyline_pull.py",
+    "status": "healed",
+    "action": "guarded-preserve",
+    "error": "Transient source failure protected the RAW file. Preserved local RAW has 20,837 rows vs baseline 20,837; pipeline continued using the last healthy file."
+  },
+  {
+    "run_id": "2026-12-27T22:57:15",
+    "date": "Dec 27, 2026 10:57 PM",
     "account": "Skyline",
     "script": "Skyline_pull.py",
     "status": "healed",
