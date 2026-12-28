@@ -71,21 +71,22 @@
     {
       "account": "Data Carz",
       "script": "dc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-28T20:17:40.786403",
+      "status": "checking",
+      "timestamp": "2026-12-28T20:24:05.042586",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-28T20:17:40.786378"
     },
     {
       "account": "Associated Cab",
       "script": "ac_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-28T20:17:06.331241",
+      "status": "running",
+      "timestamp": "2026-12-28T20:24:05.045301",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-28T20:24:05.045286"
     },
     {
       "account": "Ollies",
@@ -207,21 +208,22 @@
     {
       "account": "Reno Cab",
       "script": "rc_pull.py",
-      "status": "running",
-      "timestamp": "2026-12-28T20:18:42.257468",
+      "status": "checking",
+      "timestamp": "2026-12-28T20:24:03.311481",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2026-12-28T20:18:42.257453"
     },
     {
       "account": "Kelowna",
       "script": "kel_pull.py",
-      "status": "queued",
-      "timestamp": "2026-12-28T20:17:06.484918",
+      "status": "running",
+      "timestamp": "2026-12-28T20:24:03.315430",
       "lane": "Lane 4 - Standard and Direct",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2026-12-28T20:24:03.315413"
     },
     {
       "account": "YCDC",
