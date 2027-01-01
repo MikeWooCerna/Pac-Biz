@@ -12,6 +12,14 @@
       "status": "pass",
       "timestamp": "2027-01-01T20:10:13.947004",
       "error": null
+    },
+    {
+      "account": "Coaching",
+      "script": "asana_pull.py",
+      "exit_code": 0,
+      "status": "pass",
+      "timestamp": "2027-01-01T20:10:31.627706",
+      "error": null
     }
   ]
 }
