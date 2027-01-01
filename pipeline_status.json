@@ -64,10 +64,10 @@
     {
       "account": "Trans Iowa",
       "script": "ti_pull.py",
-      "status": "running",
-      "timestamp": "2027-01-01T20:25:32.311082",
+      "status": "checking",
+      "timestamp": "2027-01-01T20:26:01.208384",
       "lane": "Lane 2 - Hamilton",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2027-01-01T20:25:32.311072"
     },
@@ -94,21 +94,22 @@
     {
       "account": "Ollies",
       "script": "ol_pull.py",
-      "status": "running",
-      "timestamp": "2027-01-01T20:21:48.114703",
+      "status": "checking",
+      "timestamp": "2027-01-01T20:25:51.175683",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2027-01-01T20:21:48.114687"
     },
     {
       "account": "Circle Taxi",
       "script": "ct_pull.py",
-      "status": "queued",
-      "timestamp": "2027-01-01T20:10:36.087753",
+      "status": "running",
+      "timestamp": "2027-01-01T20:25:51.188219",
       "lane": "Lane 3 - Direct QA",
       "exit_code": null,
-      "error": null
+      "error": null,
+      "started_at": "2027-01-01T20:25:51.188201"
     },
     {
       "account": "YCOV",
@@ -232,10 +233,10 @@
     {
       "account": "YCDC",
       "script": "ycdc_pull.py",
-      "status": "running",
-      "timestamp": "2027-01-01T20:21:15.350513",
+      "status": "checking",
+      "timestamp": "2027-01-01T20:25:35.187873",
       "lane": "Lane 4 - Standard and Direct",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2027-01-01T20:21:15.350500"
     }
