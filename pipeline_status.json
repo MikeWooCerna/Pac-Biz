@@ -262,6 +262,14 @@
       "error": null,
       "started_at": "2027-01-02T20:27:36.224096",
       "rows": 3521
+    },
+    {
+      "account": "Build",
+      "script": "dashboard.py",
+      "exit_code": 0,
+      "status": "pass",
+      "timestamp": "2027-01-02T21:02:57.800759",
+      "error": null
     }
   ]
 }
