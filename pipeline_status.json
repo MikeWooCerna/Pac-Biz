@@ -114,10 +114,10 @@
     {
       "account": "YCOV",
       "script": "ycov_pull.py",
-      "status": "running",
-      "timestamp": "2027-01-02T20:34:09.493916",
+      "status": "checking",
+      "timestamp": "2027-01-02T20:35:34.123908",
       "lane": "Lane 3 - Direct QA",
-      "exit_code": null,
+      "exit_code": 0,
       "error": null,
       "started_at": "2027-01-02T20:34:09.493902"
     },
