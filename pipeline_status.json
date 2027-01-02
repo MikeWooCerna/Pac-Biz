@@ -1,8 +1,8 @@
 {
   "run_id": "2027-01-02T20:17:09",
   "started_at": "2027-01-02T20:17:09.890244",
-  "finished_at": null,
-  "status": "running",
+  "finished_at": "2027-01-02T20:40:00.264952",
+  "status": "success",
   "failed_at": null,
   "steps": [
     {
